@@ -1,6 +1,9 @@
 # 🛒 Indian E-Commerce Analytics Dashboard (Python + Tkinter)
 
+## Screenshot
 
+<img src="https://github.com/rohansingh2609/Interactive-Indian-E-Commerce-Analytics-Dashboard-in-Python/blob/main/Screenshot%202025-08-13%20220509.png"/>
+<img src="https://github.com/rohansingh2609/Interactive-Indian-E-Commerce-Analytics-Dashboard-in-Python/blob/main/Screenshot%202025-08-13%20220541.png"/>
 ---
 
 ## 📌 Overview
